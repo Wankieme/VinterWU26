@@ -1,5 +1,5 @@
 body {
-    background: #FFD1EE;
+    background: #F9D9A7;
     margin-left: 10%;
     margin-right: 10%
 }
@@ -8,6 +8,8 @@ body {
     display: grid;
     height: auto;
     width: auto;
+    box-sizing: border-box;
+    flex-wrap: wrap;
     grid-template-columns: 50% 50%;
     grid-template-rows: 15vh 12vh 30vh 30vh 30vh;
     grid-template-areas:
@@ -24,11 +26,14 @@ header {
     border-radius: 20px;
     margin: 1rem;
     display: flex;
-    width: auto;
+    width: 200px;
     place-items: center;
     justify-content: center;
     margin-left:30%;
     margin-right: 30%;
+    box-shadow: 10px 10px black;
+    border: 5px solid #006089;
+    margin: 10px;
 }
 
 nav {
@@ -36,6 +41,12 @@ nav {
     background:#2784A7;
     border-radius: 20px;
     margin: 1rem;
+    box-shadow: 10px 10px black;
+    border: 5px solid #006089;
+    justify-content: space-around;
+    align-items: center;
+    display: flex;
+    font-size: 30px
 }
 
 main {
@@ -43,6 +54,8 @@ main {
     background: #2784A7;
     border-radius: 20px;
     margin: 1rem;
+    box-shadow: 10px 10px black;
+    border: 5px solid #006089;
 }
 
 aside {
@@ -50,6 +63,8 @@ aside {
     background: #2784A7;
     border-radius: 20px;
     margin: 1rem;
+    box-shadow: 10px 10px black;
+    border: 5px solid #006089;
 }
 
 section {
@@ -57,6 +72,8 @@ section {
     background: #2784A7;
     border-radius: 20px;
     margin: 1rem;
+    box-shadow: 10px 10px black;
+    border: 5px solid #006089;
 }
 
 footer {
@@ -64,4 +81,6 @@ footer {
     background: #2784A7;
     border-radius: 20px;
     margin: 1rem;
+    box-shadow: 10px 10px black;
+    border: 5px solid #006089;
 }
